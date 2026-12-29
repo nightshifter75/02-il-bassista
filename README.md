@@ -52,20 +52,6 @@ Non voglio certo scrivere un metodo per insegnare a suonare il basso elettrico! 
 
 Ebbene, eccomi qui a condividere le mie esperienze nello studio del basso, della teoria, dell'ear training e dei vari repertori. Il viaggio sarà lungo e tortuoso, il trabiccolo che vi trasporterà sarà malfermo e traballante, ma le informazioni saranno le più accurate possibile e il tono si manterrà semiserio. Se avete ancora voglia di starmi a sentire, vi do volentieri uno strappo.
 
-## Indice degli argomenti
-
-1. [Bibliografia](01-bibliografia.md)
-2. [Consigli utili](02-consigli-utili.md)
-3. [Com'è fatto il basso elettrico?](03-com-e-fatto-il-basso-elettrico.md)
-4. [Postura, mani e riscaldamento](04-postura-mani-riscaldamento.md)
-5. [Note fantastiche (e dove trovarle)](05-note-fantastiche-%28e-dove-trovarle%29.md)
-6. [Cenni di teoria musicale](06-cenni-di-teoria-musicale.md)
-7. [La scala cromatica](07-la-scala-cromatica.md)
-8. [La scala maggiore](08-la-scala-maggiore.md)
-9. [Il circolo delle quinte](09-il-circolo-delle-quinte.md)
-10. [Tetracordi maggiori, triadi e i modi greci](10-tetracordi-maggiori-triadi-e-i-modi-greci.md)
-11. [Esercizio di Bruno Zoia](11-esercizio-di-bruno-zoia.md)
-
 **P.S.:** Questi "appunti" nascono tanti anni fa e continuano a crescere. Se ci sono errori, segnalatemelo.
 
 ![Infografica](img/infografica/il-bassista.jpg)
